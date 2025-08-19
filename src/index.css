@@ -1,0 +1,161 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Tema Escuro (Padrão) */
+  --color-bg-main: #020617; /* slate-950 */
+  --color-bg-card: rgba(15, 23, 42, 0.5); /* slate-900 com transparência */
+  --color-border: rgba(51, 65, 85, 0.8); /* slate-700 */
+  --color-text-header: #e2e8f0; /* slate-200 */
+  --color-text-body: #94a3b8; /* slate-400 */
+  --color-text-muted: #64748b; /* slate-500 */
+  --color-accent: #38bdf8; /* sky-400 */
+  --color-input-bg: #1e293b; /* slate-800 */
+  --color-input-border: #334155; /* slate-700 */
+  --color-input-text: #e2e8f0; /* slate-200 */
+  --color-button-hover-bg: rgba(255, 255, 255, 0.1);
+  --color-button-cooperate: #10b981; /* emerald-500 */
+  --color-button-cooperate-hover: #059669; /* emerald-600 */
+  --color-button-betray: #f43f5e; /* rose-500 */
+  --color-button-betray-hover: #e11d48; /* rose-600 */
+  --color-button-reset: #0ea5e9; /* sky-500 */
+  --color-button-reset-hover: #0284c7; /* sky-600 */
+  --color-button-theme-bg: #1e293b; /* slate-800 */
+  --color-button-theme-text: #94a3b8; /* slate-400 */
+  --color-button-theme-border: #334155; /* slate-700 */
+  --color-button-theme-selected-bg: #1e293b; /* slate-800 */
+  --color-button-theme-selected-text: #38bdf8; /* sky-400 */
+  --color-button-theme-selected-border: #38bdf8; /* sky-400 */
+  --color-button-icon-bg: transparent;
+  --color-button-icon-hover-bg: rgba(56, 189, 248, 0.1); /* sky-400 com transparência */
+  --color-button-icon-text: #94a3b8; /* slate-400 */
+  --color-button-icon-hover-text: #38bdf8; /* sky-400 */
+}
+
+[data-theme="light"] {
+  --color-bg-main: #f1f5f9; /* slate-100 */
+  --color-bg-card: rgba(255, 255, 255, 0.5);
+  --color-border: #cbd5e1; /* slate-300 */
+  --color-text-header: #0f172a; /* slate-900 */
+  --color-text-body: #334155; /* slate-700 */
+  --color-text-muted: #64748b; /* slate-500 */
+  --color-accent: #0ea5e9; /* sky-500 */
+  --color-input-bg: #e2e8f0; /* slate-200 */
+  --color-input-border: #94a3b8; /* slate-400 */
+  --color-input-text: #0f172a; /* slate-900 */
+  --color-button-hover-bg: rgba(0, 0, 0, 0.05);
+  --color-button-cooperate: #10b981; /* emerald-500 */
+  --color-button-cooperate-hover: #059669; /* emerald-600 */
+  --color-button-betray: #f43f5e; /* rose-500 */
+  --color-button-betray-hover: #e11d48; /* rose-600 */
+  --color-button-reset: #0ea5e9; /* sky-500 */
+  --color-button-reset-hover: #0284c7; /* sky-600 */
+  --color-button-theme-bg: #ffffff;
+  --color-button-theme-text: #64748b; /* slate-500 */
+  --color-button-theme-border: #e2e8f0; /* slate-200 */
+  --color-button-theme-selected-bg: #ffffff;
+  --color-button-theme-selected-text: #0ea5e9; /* sky-500 */
+  --color-button-theme-selected-border: #0ea5e9; /* sky-500 */
+  --color-button-icon-bg: transparent;
+  --color-button-icon-hover-bg: rgba(14, 165, 233, 0.1); /* sky-500 com transparência */
+  --color-button-icon-text: #64748b; /* slate-500 */
+  --color-button-icon-hover-text: #0ea5e9; /* sky-500 */
+}
+
+[data-theme="blue"] {
+  --color-bg-main: #0c2444;
+  --color-bg-card: rgba(13, 48, 87, 0.5);
+  --color-border: rgba(28, 79, 132, 0.8);
+  --color-text-header: #dbeafe; /* blue-100 */
+  --color-text-body: #93c5fd; /* blue-300 */
+  --color-text-muted: #60a5fa; /* blue-400 */
+  --color-accent: #60a5fa; /* blue-400 */
+  --color-input-bg: #1e3a8a; /* blue-900 */
+  --color-input-border: #2563eb; /* blue-600 */
+  --color-input-text: #dbeafe; /* blue-100 */
+  --color-button-hover-bg: rgba(255, 255, 255, 0.1);
+  --color-button-cooperate: #10b981; /* emerald-500 */
+  --color-button-cooperate-hover: #059669; /* emerald-600 */
+  --color-button-betray: #f43f5e; /* rose-500 */
+  --color-button-betray-hover: #e11d48; /* rose-600 */
+  --color-button-reset: #60a5fa; /* blue-400 */
+  --color-button-reset-hover: #3b82f6; /* blue-500 */
+  --color-button-theme-bg: #1e3a8a; /* blue-900 */
+  --color-button-theme-text: #93c5fd; /* blue-300 */
+  --color-button-theme-border: #2563eb; /* blue-600 */
+  --color-button-theme-selected-bg: #1e3a8a; /* blue-900 */
+  --color-button-theme-selected-text: #60a5fa; /* blue-400 */
+  --color-button-theme-selected-border: #60a5fa; /* blue-400 */
+  --color-button-icon-bg: transparent;
+  --color-button-icon-hover-bg: rgba(96, 165, 250, 0.1); /* blue-400 com transparência */
+  --color-button-icon-text: #93c5fd; /* blue-300 */
+  --color-button-icon-hover-text: #60a5fa; /* blue-400 */
+}
+
+body {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-body);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
